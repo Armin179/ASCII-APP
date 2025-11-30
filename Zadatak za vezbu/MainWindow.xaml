@@ -1,0 +1,61 @@
+﻿<Window x:Class="Zadatak_za_vezbu.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Zadatak_za_vezbu"
+        mc:Ignorable="d"
+        Background="#0D3D3C"
+        Title="ASCII app" Height="450" Width="800"
+        KeyDown="Window_KeyDown">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="2*" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0" VerticalAlignment="Center">
+            <TextBlock Text="Dobar dan i srecan rad" 
+                       Foreground="Green" FontSize="20" 
+                       HorizontalAlignment="Center" Margin="0 20"/>
+            <TextBlock Text="Provera ASCII koda" 
+                       Foreground="Green" FontSize="20" 
+                       HorizontalAlignment="Center"/>
+        </StackPanel>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="3*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!-- Row definitions to simulate 80%-10%-10% proportion -->
+            <Grid.RowDefinitions>
+                <RowDefinition Height="8*" />
+                <!-- TextBox ~80% -->
+                <RowDefinition Height="1*" />
+                <!-- Space ~10% -->
+                <RowDefinition Height="1*" />
+                <!-- Button ~10% -->
+            </Grid.RowDefinitions>
+
+            <!-- TextBox -->
+            <TextBox x:Name="textBoxEvent" Grid.Row="0" Grid.Column="1" 
+             Text="Enter character here..." 
+             />
+
+            <!-- Button -->
+            <Button Grid.Row="2" Grid.Column="1"
+            Content="Izlazak iz programa" Foreground="Red" Click="Button_Click"
+            />
+        </Grid>
+
+
+    </Grid>
+</Window>
